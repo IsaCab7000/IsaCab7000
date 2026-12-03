@@ -58,29 +58,26 @@ Hola me llamo Isaías, soy un estudiante de Ciencia de Datos e Inteligencia Arti
     <td width="50%" valign="top">
       <h3 align="center">🚗 Siniestralidad Vial en Ecuador (2021–2024)</h3>
       <p align="center">
-        <a href="https://github.com/TU_USUARIO/Siniestralidad-Vial-Ecuador" target="_blank">
-          <img src="assets/siniestralidad.png" width="400" alt="Siniestralidad Vial en Ecuador">
+        <a href="https://github.com/IsaCab7000/Analisis-de-Siniestralidad-Vial-en-Ecuador-" target="_blank">
+          <img src="https://github.com/IsaCab7000/Analisis-de-Siniestralidad-Vial-en-Ecuador-/blob/main/images/horas_siniestras.png" width="400" alt="Análisis de Siniestralidad Vial en Ecuador">
         </a>
       </p>
       <p align="center">
         Dashboard para el análisis temporal y la geolocalización de accidentes de tránsito. Unificación y limpieza de más de <strong>85,000 registros</strong>, geocodificación automatizada y mapas dinámicos por gravedad.
       </p>
       <p align="center">
-        <a href="https://github.com/TU_USUARIO/Siniestralidad-Vial-Ecuador" target="_blank">
+        <a href="https://github.com/IsaCab7000/Analisis-de-Siniestralidad-Vial-en-Ecuador-" target="_blank">
           <img src="https://img.shields.io/badge/REPOSITORIO-FF4B4B?style=flat&logo=github&logoColor=white">
         </a>
-        <a href="https://github.com/TU_USUARIO/Siniestralidad-Vial-Ecuador/blob/main/docs/DOCUMENTACION.md" target="_blank">
+        <a href="https://github.com/IsaCab7000/Analisis-de-Siniestralidad-Vial-en-Ecuador-/blob/main/docs/DOCUMENTACI%C3%93N.pdf" target="_blank">
           <img src="https://img.shields.io/badge/DOCUMENTACIÓN-0A66C2?style=flat&logo=readthedocs&logoColor=white">
-        </a>
-        <a href="https://TU_APP.streamlit.app" target="_blank">
-          <img src="https://img.shields.io/badge/DEMO-00C853?style=flat&logo=streamlit&logoColor=white">
         </a>
       </p>
       <p align="center">
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
         <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white">
-        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white">
-        <img src="https://img.shields.io/badge/Folium-77B829?style=flat-square&logo=leaflet&logoColor=white">
+        <img src="https://img.shields.io/badge/Plotly-FF4B4B?style=flat-square&logo=plotly&logoColor=white">
+        <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white">
       </p>
     </td>
     <td width="50%" valign="top">
