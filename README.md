@@ -56,45 +56,20 @@ Hola me llamo Isaías, soy un estudiante de Ciencia de Datos e Inteligencia Arti
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🚗 Siniestralidad Vial en Ecuador (2021–2024)</h3>
-      <p align="center">
-        <a href="https://github.com/IsaCab7000/Analisis-de-Siniestralidad-Vial-en-Ecuador-" target="_blank">
-          <img src="https://github.com/IsaCab7000/Analisis-de-Siniestralidad-Vial-en-Ecuador-/blob/main/images/horas_siniestras.png" width="400" alt="Análisis de Siniestralidad Vial en Ecuador">
-        </a>
-      </p>
-      <p align="center">
-        Dashboard para el análisis temporal y la geolocalización de accidentes de tránsito. Unificación y limpieza de más de <strong>85,000 registros</strong>, geocodificación automatizada y mapas dinámicos por gravedad.
-      </p>
-      <p align="center">
-        <a href="https://github.com/IsaCab7000/Analisis-de-Siniestralidad-Vial-en-Ecuador-" target="_blank">
-          <img src="https://img.shields.io/badge/REPOSITORIO-FF4B4B?style=flat&logo=github&logoColor=white">
-        </a>
-        <a href="https://github.com/IsaCab7000/Analisis-de-Siniestralidad-Vial-en-Ecuador-/blob/main/docs/DOCUMENTACI%C3%93N.pdf" target="_blank">
-          <img src="https://img.shields.io/badge/DOCUMENTACIÓN-0A66C2?style=flat&logo=readthedocs&logoColor=white">
-        </a>
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white">
-        <img src="https://img.shields.io/badge/Plotly-FF4B4B?style=flat-square&logo=plotly&logoColor=white">
-        <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white">
-      </p>
-    </td>
-    <td width="50%" valign="top">
       <h3 align="center">🤱 Riesgo Materno-Neonatal en Ecuador</h3>
       <p align="center">
-        <a href="https://github.com/TU_USUARIO/Riesgo-Materno-Neonatal-Ecuador" target="_blank">
-          <img src="assets/materno.png" width="400" alt="Riesgo Materno-Neonatal">
+        <a href="https://github.com/IsaCab7000/Segmentaci-n-Multidimensional-del-Riesgo-Materno-Neonatal-en-Ecuador-en-el-2025" target="_blank">
+          <img src="https://github.com/IsaCab7000/Segmentaci-n-Multidimensional-del-Riesgo-Materno-Neonatal-en-Ecuador-en-el-2025/blob/main/images/madres_menores.png?raw=true" width="400" alt="Madres menores de edad por provincias">
         </a>
       </p>
       <p align="center">
-        Proyecto grupal de <strong>clustering K-Means</strong> sobre más de 250,000 registros de las Estadísticas Vitales 2022 (INEC): perfiles de riesgo neonatal y análisis territorial de 24 provincias.
+        Proyecto grupal de <strong>clustering K-Means</strong> sobre más de 230,000 registros de las Estadísticas Vitales 2022 (INEC): perfiles de riesgo neonatal y análisis territorial de 24 provincias.
       </p>
       <p align="center">
-        <a href="https://github.com/TU_USUARIO/Riesgo-Materno-Neonatal-Ecuador" target="_blank">
+        <a href="https://github.com/IsaCab7000/Segmentaci-n-Multidimensional-del-Riesgo-Materno-Neonatal-en-Ecuador-en-el-2025" target="_blank">
           <img src="https://img.shields.io/badge/REPOSITORIO-EC4899?style=flat&logo=github&logoColor=white">
         </a>
-        <a href="https://github.com/TU_USUARIO/Riesgo-Materno-Neonatal-Ecuador/blob/main/docs/DOCUMENTACION.md" target="_blank">
+        <a href="https://github.com/IsaCab7000/Segmentaci-n-Multidimensional-del-Riesgo-Materno-Neonatal-en-Ecuador-en-el-2025/blob/main/docs/DOCUMENTACION.md" target="_blank">
           <img src="https://img.shields.io/badge/DOCUMENTACIÓN-0A66C2?style=flat&logo=readthedocs&logoColor=white">
         </a>
       </p>
@@ -104,8 +79,6 @@ Hola me llamo Isaías, soy un estudiante de Ciencia de Datos e Inteligencia Arti
         <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white">
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3 align="center">🏨 App Hotel Sol y Descanso</h3>
       <p align="center">
@@ -130,27 +103,31 @@ Hola me llamo Isaías, soy un estudiante de Ciencia de Datos e Inteligencia Arti
         <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white">
       </p>
     </td>
+    </tr>
+    <tr>
     <td width="50%" valign="top">
-      <h3 align="center">📊 Predicción de Churn</h3>
+      <h3 align="center">🚗 Siniestralidad Vial en Ecuador (2021–2024)</h3>
       <p align="center">
-        <a href="https://github.com/TU_USUARIO/Prediccion-Churn-CRISP-DM" target="_blank">
-          <img src="assets/churn.png" width="400" alt="Predicción de Churn">
+        <a href="https://github.com/IsaCab7000/Analisis-de-Siniestralidad-Vial-en-Ecuador-" target="_blank">
+          <img src="https://github.com/IsaCab7000/Analisis-de-Siniestralidad-Vial-en-Ecuador-/blob/main/images/horas_siniestras.png" width="400" alt="Análisis de Siniestralidad Vial en Ecuador">
         </a>
       </p>
       <p align="center">
-        Proyecto de machine learning con metodología <strong>CRISP-DM</strong> sobre datos de clientes de telecomunicaciones: preparación de datos, modelos, validación y evaluación.
+        Dashboard para el análisis temporal y la geolocalización de accidentes de tránsito. Unificación y limpieza de más de <strong>85,000 registros</strong>, geocodificación automatizada y mapas dinámicos por gravedad.
       </p>
       <p align="center">
-        <a href="https://github.com/TU_USUARIO/Prediccion-Churn-CRISP-DM" target="_blank">
-          <img src="https://img.shields.io/badge/REPOSITORIO-7C3AED?style=flat&logo=github&logoColor=white">
+        <a href="https://github.com/IsaCab7000/Analisis-de-Siniestralidad-Vial-en-Ecuador-" target="_blank">
+          <img src="https://img.shields.io/badge/REPOSITORIO-FF4B4B?style=flat&logo=github&logoColor=white">
         </a>
-        <a href="https://github.com/TU_USUARIO/Prediccion-Churn-CRISP-DM/blob/main/docs/DOCUMENTACION.md" target="_blank">
+        <a href="https://github.com/IsaCab7000/Analisis-de-Siniestralidad-Vial-en-Ecuador-/blob/main/docs/DOCUMENTACI%C3%93N.pdf" target="_blank">
           <img src="https://img.shields.io/badge/DOCUMENTACIÓN-0A66C2?style=flat&logo=readthedocs&logoColor=white">
         </a>
       </p>
       <p align="center">
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white">
+        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white">
+        <img src="https://img.shields.io/badge/Plotly-FF4B4B?style=flat-square&logo=plotly&logoColor=white">
+        <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white">
       </p>
     </td>
   </tr>
